@@ -2,6 +2,8 @@ import { useState, useEffect } from "react";
 import { getGuests } from "../api/guests";
 
 export default function GuestList() {
+  const [guests, setGuests] = useState([]);
+
   return (
     <>
       <h1>Guest List</h1>
