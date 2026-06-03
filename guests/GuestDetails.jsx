@@ -1,12 +1,12 @@
 import { useState, useEffect } from "react";
 import { getGuest } from "../api/guests";
 
-export default function GuestDetails(id) {
+export default function GuestDetails(guestId) {
   const [guest, setGuest] = useState(null);
 
   useEffect(() => {
     const syncGuest = async () => {
-      const data = await getGuest(id);
+      const data = await getGuest(guestId);
       setGuest(data);
     };
     syncGuest();
@@ -14,13 +14,11 @@ export default function GuestDetails(id) {
 
   return (
     <article>
-      <h1>//guest name</h1>
-      <p>
-        //email
-        <br /> phone
-        <br /> bio
-        <br /> job
-      </p>
+      <h1>{guest.name}</h1>
+      <p>{guest.email}</p>
+      <p>{guest.phone}</p>
+      <p>{guest.job}</p>
+      <p>{guest.bio}</p>
       <button>Back</button>
     </article>
   );
