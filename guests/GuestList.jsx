@@ -10,6 +10,13 @@ export default function GuestList() {
             <th>Phone</th>
           </tr>
         </thead>
+        <tbody>
+          <tr>
+            <td>guest name</td>
+            <td>guest email</td>
+            <td>guest phone</td>
+          </tr>
+        </tbody>
       </table>
       <p>Select a guest to see more details</p>
     </>
