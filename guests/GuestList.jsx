@@ -1,11 +1,16 @@
+import { useState, useEffect } from "react";
 import { getGuests } from "../api/guests";
 
 export default function GuestList() {
+  const [guest, setGuest] = useState(null);
+
   useEffect(() => {
     const syncGuests = async () => {
       const data = await getGuest(id);
+      setGuest(data);
     };
-  });
+    syncGuest();
+  }, [guestId]);
 
   return (
     <>
