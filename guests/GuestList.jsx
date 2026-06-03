@@ -24,11 +24,13 @@ export default function GuestList() {
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td>guest name</td>
-            <td>guest email</td>
-            <td>guest phone</td>
-          </tr>
+          {guests.map((guest) => (
+            <tr>
+              <td>{guest.name}</td>
+              <td>{guest.email}</td>
+              <td>{guest.phone}</td>
+            </tr>
+          ))}
         </tbody>
       </table>
       <p>Select a guest to see more details</p>
