@@ -1,3 +1,6 @@
+import { useState, useEffect } from "react";
+import { getGuest } from "../api/guests";
+
 export default function GuestDetails(id) {
   const [guest, setGuest] = useState(null);
 
