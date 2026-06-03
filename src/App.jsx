@@ -4,7 +4,6 @@
 export default function App() {
   return (
   <main>
-    {//guest list}
-    {//guest details}
+    {//guest list} OR(ternary based on guest details state variable) {//guest details}
   </main>);
 }
