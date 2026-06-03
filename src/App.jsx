@@ -6,7 +6,12 @@ import GuestDetails from "./guests/GuestDetails";
 export default function App() {
   const [guestId, setGuestId] = useState(null);
   return (
-  <main>
-    {//guest list} OR(ternary based on guest details state variable) {//guest details}
-  </main>);
+    <main>
+      {guestId ? (
+        <GuestDetails guestId={guestId} setGuestId={setGuestId} />
+      ) : (
+        <GuestList setGuestId={setGuestId} />
+      )}
+    </main>
+  );
 }

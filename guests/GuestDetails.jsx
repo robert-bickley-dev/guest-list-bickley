@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { getGuest } from "../api/guests";
 
-export default function GuestDetails(guestId) {
+export default function GuestDetails({ guestId, setGuestId }) {
   const [guest, setGuest] = useState(null);
 
   useEffect(() => {
@@ -19,7 +19,7 @@ export default function GuestDetails(guestId) {
       <p>{guest.phone}</p>
       <p>{guest.job}</p>
       <p>{guest.bio}</p>
-      <button>Back</button>
+      <button onClick={() => setGuestId(null)}>Back</button>
     </article>
   );
 }
