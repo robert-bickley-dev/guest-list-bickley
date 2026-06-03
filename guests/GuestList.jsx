@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { getGuests } from "../api/guests";
 
-export default function GuestList() {
+export default function GuestList({ setGuestId }) {
   const [guests, setGuests] = useState([]);
 
   useEffect(() => {
@@ -25,7 +25,7 @@ export default function GuestList() {
         </thead>
         <tbody>
           {guests.map((guest) => (
-            <tr key={guest.id}>
+            <tr key={guest.id} onClick={() => setGuestId(guest.id)}>
               <td>{guest.name}</td>
               <td>{guest.email}</td>
               <td>{guest.phone}</td>
