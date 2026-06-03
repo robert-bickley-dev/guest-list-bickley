@@ -1,3 +1,10 @@
+
+//imports for guest list and guest details
+
 export default function App() {
-  return <></>;
+  return (
+  <main>
+    {//guest list}
+    {//guest details}
+  </main>);
 }
