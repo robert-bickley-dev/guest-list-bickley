@@ -4,6 +4,14 @@ import { getGuests } from "../api/guests";
 export default function GuestList() {
   const [guests, setGuests] = useState([]);
 
+  useEffect(() => {
+    const syncGuests = async () => {
+      const data = await getGuests();
+      setGuests(data);
+    };
+    syncGuests();
+  }, []);
+
   return (
     <>
       <h1>Guest List</h1>

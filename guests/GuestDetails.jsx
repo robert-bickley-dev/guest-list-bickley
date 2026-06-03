@@ -2,7 +2,7 @@ export default function GuestDetails(id) {
   const [guest, setGuest] = useState(null);
 
   useEffect(() => {
-    const syncGuests = async () => {
+    const syncGuest = async () => {
       const data = await getGuest(id);
       setGuest(data);
     };
