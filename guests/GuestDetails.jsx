@@ -1,4 +1,14 @@
 export default function GuestDetails(id) {
+  const [guest, setGuest] = useState(null);
+
+  useEffect(() => {
+    const syncGuests = async () => {
+      const data = await getGuest(id);
+      setGuest(data);
+    };
+    syncGuest();
+  }, [guestId]);
+
   return (
     <article>
       <h1>//guest name</h1>
