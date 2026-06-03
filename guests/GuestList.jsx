@@ -1,4 +1,12 @@
+import { getGuests } from "../api/guests";
+
 export default function GuestList() {
+  useEffect(() => {
+    const syncGuests = async () => {
+      const data = await getGuest(id);
+    };
+  });
+
   return (
     <>
       <h1>Guest List</h1>
