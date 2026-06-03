@@ -25,7 +25,7 @@ export default function GuestList() {
         </thead>
         <tbody>
           {guests.map((guest) => (
-            <tr>
+            <tr key={guest.id}>
               <td>{guest.name}</td>
               <td>{guest.email}</td>
               <td>{guest.phone}</td>
