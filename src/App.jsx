@@ -1,5 +1,5 @@
 import { useState } from "react";
-//imports for guest list and guest details
+
 import GuestList from "./guests/GuestList";
 import GuestDetails from "./guests/GuestDetails";
 

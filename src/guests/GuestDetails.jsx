@@ -12,8 +12,10 @@ export default function GuestDetails({ guestId, setGuestId }) {
     syncGuest();
   }, [guestId]);
 
+  if (!guest) return <p>Loading...</p>;
+
   return (
-    <article>
+    <article className="guest-details">
       <h1>{guest.name}</h1>
       <p>{guest.email}</p>
       <p>{guest.phone}</p>

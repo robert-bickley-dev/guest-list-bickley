@@ -15,7 +15,7 @@ export async function getGuests() {
 
 export async function getGuest(id) {
   try {
-    const response = await fetch(API + "/guests" + id);
+    const response = await fetch(API + "/guests/" + id);
     const result = await response.json();
     return result.data;
   } catch (error) {
